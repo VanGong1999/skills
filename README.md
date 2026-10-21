@@ -1,9 +1,9 @@
 
 # 剧本知识库：
-https://github.com/GongLingRui/skills
+https://github.com/VanGong1999/skills
 
 # 影视创作skills：
-https://github.com/GongLingRui/screen-creative-skills
+https://github.com/VanGong1999/screen-creative-skills
 
 # 影视创作Agents：
-https://github.com/GongLingRui/juben
+https://github.com/VanGong1999/juben
